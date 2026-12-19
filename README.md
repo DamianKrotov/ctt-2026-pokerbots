@@ -34,5 +34,3 @@ here. With their starter kit:
 ```bash
 python local_match.py day2_bot.py bots/house/equity_bot.py bots/house/aggro_bot.py --variant dealers_choice
 ```
-
-Built with Claude Code.
